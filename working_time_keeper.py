@@ -64,7 +64,7 @@ def get_first_argument():
         print('Je potřeba zadat právě jeden argument - název společnosti/činnosti.')
         sys.exit()
 
-def main():
+def start():
     print()
     work = Work(get_first_argument())
     print(f'Zahájil si práci "{work.company}" v {work.begin_time.strftime("%H:%M")}.')
@@ -76,4 +76,4 @@ def main():
     work.write_csv_file()
 
 if __name__ == '__main__':
-    main()
+    start()
